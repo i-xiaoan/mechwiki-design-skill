@@ -1,0 +1,14 @@
+{
+  "name": "mechwiki-skills",
+  "owner": { "name": "MechWiki" },
+  "plugins": [
+    {
+      "name": "mechwiki-design",
+      "source": "./",
+      "description": "66 mechanical-engineering sizing calculators from MechWiki with printable evaluation reports.",
+      "version": "1.0.0",
+      "homepage": "https://mechwiki.com/calc",
+      "license": "MIT"
+    }
+  ]
+}

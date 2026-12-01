@@ -15,13 +15,24 @@ The skill does not guess formulas. It reads the form definition from the site, a
 
 ## Install
 
-Copy the `mechwiki-design` folder into your skills directory.
+As a Claude Code plugin:
 
-Claude Code, for one user:
+```
+/plugin marketplace add i-xiaoan/mechwiki-design-skill
+/plugin install mechwiki-design@mechwiki-skills
+```
+
+With the `skills` CLI:
+
+```bash
+npx skills add i-xiaoan/mechwiki-design-skill
+```
+
+Or copy the `skills/mechwiki-design` folder into your skills directory by hand. Claude Code, for one user:
 
 ```bash
 git clone https://github.com/i-xiaoan/mechwiki-design-skill.git
-cp -r mechwiki-design-skill/mechwiki-design ~/.claude/skills/
+cp -r mechwiki-design-skill/skills/mechwiki-design ~/.claude/skills/
 ```
 
 Claude Code, for one project: copy it to `.claude/skills/` in the repository instead.
@@ -36,7 +47,7 @@ Ask your assistant something like:
 - "A ball screw moves 40 kg over 300 mm in 0.8 s. Which servo do I need?"
 - "What is the fill ratio of a 60 × 40 mm duct with four Ø10 and two Ø8 cables?"
 
-Sample reports are in [`mechwiki-design/samples`](mechwiki-design/samples).
+Sample reports are in [`skills/mechwiki-design/samples`](skills/mechwiki-design/samples).
 
 ## Good to know
 
@@ -66,7 +77,7 @@ The skill files in this repository are released under the [MIT License](LICENSE)
 
 ### 安装
 
-把 `mechwiki-design` 文件夹复制到技能目录。Claude Code 个人使用放 `~/.claude/skills/`，项目内使用放仓库的 `.claude/skills/`。其他支持 `SKILL.md` 格式的助手可以直接加载这个文件夹。
+Claude Code 里可以用 `/plugin marketplace add i-xiaoan/mechwiki-design-skill` 再 `/plugin install mechwiki-design@mechwiki-skills` 安装；或者用 `npx skills add i-xiaoan/mechwiki-design-skill`；也可以手动把 `skills/mechwiki-design` 文件夹复制到技能目录。Claude Code 个人使用放 `~/.claude/skills/`，项目内使用放仓库的 `.claude/skills/`。其他支持 `SKILL.md` 格式的助手可以直接加载这个文件夹。
 
 ### 试一下
 
@@ -74,7 +85,7 @@ The skill files in this repository are released under the [MIT License](LICENSE)
 - “滚珠丝杠带 40 kg 负载，0.8 秒走 300 mm，伺服怎么选？”
 - “60 × 40 的线槽放四根 Φ10 和两根 Φ8，槽满率多少？”
 
-报告样例在 [`mechwiki-design/samples`](mechwiki-design/samples)。
+报告样例在 [`skills/mechwiki-design/samples`](skills/mechwiki-design/samples)。
 
 ### 说明
 
