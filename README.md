@@ -50,6 +50,8 @@ The skill uses the standard `SKILL.md` format, so it also works outside Claude C
 | Grok Build | `~/.grok/skills/` | `npx skills add i-xiaoan/mechwiki-design-skill -a grok` |
 | WorkBuddy | `~/.workbuddy/skills/` | copy the folder by hand |
 
+Antigravity can also install the repository as a plugin: `agy plugin install https://github.com/i-xiaoan/mechwiki-design-skill`.
+
 Project-level installs go in `.agents/skills/` (Codex, Antigravity) or `.grok/skills/` (Grok Build).
 
 Network access: the skill calls `https://mechwiki.com`. Codex and Antigravity run commands without network by default. In Codex, set `network_access = true` under `[sandbox_workspace_write]` in `~/.codex/config.toml`; in Antigravity, allow `mechwiki.com` when asked.

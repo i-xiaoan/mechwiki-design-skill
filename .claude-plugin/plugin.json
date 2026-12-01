@@ -1,0 +1,10 @@
+{
+  "name": "mechwiki-design",
+  "description": "66 mechanical-engineering sizing calculators from MechWiki (servo and stepper sizing, cylinders, vacuum cups, guides, bearings, gears, belts, springs, wiring) with printable evaluation reports.",
+  "version": "1.0.0",
+  "author": { "name": "MechWiki", "url": "https://mechwiki.com" },
+  "homepage": "https://mechwiki.com/calc",
+  "repository": "https://github.com/i-xiaoan/mechwiki-design-skill",
+  "license": "MIT",
+  "keywords": ["mechanical-engineering", "sizing", "calculator", "automation", "mechwiki"]
+}

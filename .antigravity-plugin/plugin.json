@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mechwiki-design",
+  "displayName": "MechWiki Design",
+  "description": "66 mechanical-engineering sizing calculators from MechWiki with printable evaluation reports.",
+  "version": "1.0.0",
+  "author": { "name": "MechWiki", "url": "https://mechwiki.com" },
+  "homepage": "https://mechwiki.com/calc",
+  "repository": "https://github.com/i-xiaoan/mechwiki-design-skill",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Size a pneumatic cylinder to lift 12 kg vertically at 0.5 MPa.",
+    "A ball screw moves 40 kg over 300 mm in 0.8 s. Which servo do I need?",
+    "What is the fill ratio of a 60 x 40 mm duct with four 10 mm and two 8 mm cables?"
+  ]
+}
