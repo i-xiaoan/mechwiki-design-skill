@@ -39,6 +39,21 @@ Claude Code, for one project: copy it to `.claude/skills/` in the repository ins
 
 Other agents that support the `SKILL.md` format can load the same folder.
 
+### Codex, Antigravity, Grok Build, WorkBuddy
+
+The skill uses the standard `SKILL.md` format, so it also works outside Claude Code. Copy `skills/mechwiki-design` to the agent's skills directory, or let the `skills` CLI do it with `-a`:
+
+| Agent | Skills directory (user level) | `skills` CLI |
+|---|---|---|
+| OpenAI Codex | `~/.agents/skills/` | `npx skills add i-xiaoan/mechwiki-design-skill -a codex` |
+| Google Antigravity | `~/.gemini/config/skills/` | `npx skills add i-xiaoan/mechwiki-design-skill -a antigravity` |
+| Grok Build | `~/.grok/skills/` | `npx skills add i-xiaoan/mechwiki-design-skill -a grok` |
+| WorkBuddy | `~/.workbuddy/skills/` | copy the folder by hand |
+
+Project-level installs go in `.agents/skills/` (Codex, Antigravity) or `.grok/skills/` (Grok Build).
+
+Network access: the skill calls `https://mechwiki.com`. Codex and Antigravity run commands without network by default. In Codex, set `network_access = true` under `[sandbox_workspace_write]` in `~/.codex/config.toml`; in Antigravity, allow `mechwiki.com` when asked.
+
 ## Try it
 
 Ask your assistant something like:
@@ -78,6 +93,8 @@ The skill files in this repository are released under the [MIT License](LICENSE)
 ### 安装
 
 Claude Code 里可以用 `/plugin marketplace add i-xiaoan/mechwiki-design-skill` 再 `/plugin install mechwiki-design@mechwiki-skills` 安装；或者用 `npx skills add i-xiaoan/mechwiki-design-skill`；也可以手动把 `skills/mechwiki-design` 文件夹复制到技能目录。Claude Code 个人使用放 `~/.claude/skills/`，项目内使用放仓库的 `.claude/skills/`。其他支持 `SKILL.md` 格式的助手可以直接加载这个文件夹。
+
+Codex、Antigravity、Grok Build、WorkBuddy 也认这个格式：Codex 放 `~/.agents/skills/`，Antigravity 放 `~/.gemini/config/skills/`，Grok Build 放 `~/.grok/skills/`，WorkBuddy 放 `~/.workbuddy/skills/`。Codex 和 Antigravity 默认不联网，需要放行 `mechwiki.com`，做法见上面英文部分。
 
 ### 试一下
 
